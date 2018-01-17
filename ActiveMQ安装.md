@@ -1,5 +1,5 @@
 ## 环境  
-* activemq版本5.9.0
+* ActiveMQ版本5.9.0
 * 安装系统CentOS Linux release 7.2
 
 ## 安装步骤
