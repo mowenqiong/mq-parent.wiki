@@ -34,7 +34,7 @@ JMS API定义了5种消息体格式，也叫消息类型，可以使用不同形
 `Message.setStringProperty("username",username)`  
 2. JMS定义的属性  
 使用“JMSX”作为属性名的前缀，connection.getMetaData().getJMSXPropertyNames(),方法返回所有连接支持的JMSX属性的名字。  
-JMSXUserID:发送消息的用户标识，发送时提供商设置
+JMSXUserID:发送消息的用户标识，发送时提供商设置  
 JMSAppID：发送消息的应用标识，发送时提供商设置
 
 3. JMS供应商特定的属性  
