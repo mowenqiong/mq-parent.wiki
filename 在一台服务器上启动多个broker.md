@@ -5,7 +5,7 @@
 * 数据存放的文件名称不能重复，比如：```<kahaDB directory="${activemq.data}/kahadb2"/>```
 * 所有涉及的transportConnectors的端口，都要跟前面的不一样
 
-3.修改jetty.xml,修改端口，比如<property name="port" value="8081"/>端口必须和前面的不一样  
+3.修改jetty.xml,修改端口，比如```<property name="port" value="8081"/>```端口必须和前面的不一样  
 4.到bin下面，复制一个activemq，叫做activemq2  
 * 修改程序的pid存储文件，不能和前面的重复
 ```ACTIVEMQ_PIDFILE="$ACTIVEMQ_DATA/activemq2-`hostname`.pid"```
